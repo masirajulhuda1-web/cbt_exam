@@ -23,7 +23,7 @@ export const EmblemLogo: React.FC<EmblemLogoProps> = ({
       {/* Logo Resmi Madrasah Aliyah Sirajul Huda Marindi */}
       <div className={`relative ${sizeMap[size]} shrink-0 flex items-center justify-center overflow-hidden`}>
         <img
-          src="/assets/aistudio/logo_ma_sirajul_huda_transparan_245730dd.png"
+          src={`${import.meta.env.BASE_URL}assets/aistudio/logo_ma_sirajul_huda_transparan_245730dd.png`}
           alt="Logo Madrasah Aliyah Sirajul Huda Marindi"
           className="w-full h-full object-contain drop-shadow-xs"
         />

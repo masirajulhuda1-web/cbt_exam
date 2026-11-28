@@ -349,13 +349,14 @@ class ApiService {
   }
 
   private loadConfig(): AppConfig {
+    const envGasUrl = String((import.meta as any).env?.VITE_GAS_URL || '').trim();
     const defaults: AppConfig = {
       schoolName: 'MA Sirajul Huda Marindi',
       schoolSubName: 'Madrasah Aliyah Sirajul Huda Marindi',
       semester: 'Ganjil',
       academicYear: '2026/2027',
-      gasWebAppUrl: '',
-      useLiveGas: false,
+      gasWebAppUrl: envGasUrl,
+      useLiveGas: Boolean(envGasUrl),
       autoSaveIntervalSeconds: 5,
       maxViolationsAllowed: 3,
     };
